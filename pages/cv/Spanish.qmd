@@ -210,9 +210,8 @@ Aprendizaje en la redacción de texto académicos a través de LaTeX.
 
 ## Asociaciones
 
-**Grupo de Investigación en Microscopía y Análisis de Imágenes (GIMAI) - Investigador**\
 **Semillero de Biología del Desarrollo y Plasticidad Neural - Coordinador**\
-**Biosis Talks - Coordinador y Fundador**\
+**Biosis Talks - Coordinador** \
 **Instituto Colombiano de Neurociencias - Socio activo**\
 **Asociación Latinoamericana de Biología Sintética - Comité de expansión**\
 **Asociación Colombiana de Botánica - Socio activo**\
