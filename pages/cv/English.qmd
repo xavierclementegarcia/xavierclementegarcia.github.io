@@ -57,6 +57,12 @@ Moncayo-Fernández, A., Susped Chantre, L.F., García Cevallos, X. C., Delgado, 
 
 García X. C. G . (2026). admetshiny: Interactive ADMET and Drug-Likeness Analysis of Small Molecules (v1.1.0) \[Software\]. DOI: <https://doi.org/10.32614/CRAN.package.admetshiny>
 
+García Cevallos, X. C. (2026). LigandX (*Desmodus rotundus*): Automated ligand preparation pipeline for molecular docking (Version v1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25738815
+
+García Cevallos, X. C. (2026). adtX-Manager: a cross-platform, dependency-free command-line manager and virtual-screening front-end for AutoDock Vina and AutoDock-GPU (Version v1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25777734
+
+García Cevallos, X. C. (2027). DynamicsX (*Urceolina amazonica*) : Molecular dynamics preparation and post-processing for any engine (Version v1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25855563
+
 ## Workshops & short courses taught
 
 **From Botany to Bioinformatics: Strategies for Identifying Metabolites with Pharmacological Potential - Instituto Tecnológico Metropolitano (ITM) - XIII Colombian Congress of Botany, Medellín, Antioquia, Colombia (16 hours)** \hfill [Oct 3 - 4, 2026]{.cvfloat}\
