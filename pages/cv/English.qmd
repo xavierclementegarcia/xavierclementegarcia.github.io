@@ -28,13 +28,16 @@ format:
     css: pages/cv/English.css
 ---
 
-## Resumen
+## Summary
 
-Biology student interested in computational biology, drug discovery, and molecular biology. Experience in structural bioinformatics, molecular docking, ADMET analysis, and scientific programming (R and Python), complemented by research on natural products and neurodegenerative diseases. Author of scientific publications and speaker at national and international conferences.
+Biology student interested in computational biology, drug discovery, and molecular biology. Experience
+in structural bioinformatics, molecular docking, ADMET analysis, and scientific programming (R and
+Python), complemented by research on natural products and neurodegenerative diseases. Author of
+scientific publications and speaker at national and international conferences.
 
 ## Education
 
-**B.S Biology Student - University of Cauca - GPA: 4.3/5.0** \hfill[Aug 2020 - Present]{.cvfloat}\
+**B.S Biology Student - University of Cauca - GPA: 4.3/5.0** \hfill[Aug 2020 - Present]{.cvfloat}
 
 ## Publications
 
@@ -52,11 +55,25 @@ Moncayo-Fernández, A., Susped Chantre, L.F., García Cevallos, X. C., Delgado, 
 
 ## Software & Scientific Tools
 
-ADMETShiny (2026). García Cevallos X. C. ADMETShiny: An R package for ADMET and pharmacokinetic property prediction. Available at: (<https://xavierclementegarcia.github.io/ADMETShiny/>)
+García X. C. G . (2026). admetshiny: Interactive ADMET and Drug-Likeness Analysis of Small Molecules (v1.1.0) \[Software\]. DOI: <https://doi.org/10.32614/CRAN.package.admetshiny>
+
+## Workshops & short courses taught
+
+**From Botany to Bioinformatics: Strategies for Identifying Metabolites with Pharmacological Potential - Instituto Tecnológico Metropolitano (ITM) - XIII Colombian Congress of Botany, Medellín, Antioquia, Colombia (16 hours)** \hfill [Oct 3 - 4, 2026]{.cvfloat}\
+This course covered the application of bioinformatic strategies for the filtering and prioritization of
+previously characterized secondary metabolites, taking into account pharmacokinetic, pharmacodynamic,
+and ADMET parameters, as well as molecular docking principles for evaluating protein-ligand binding
+affinity.
+
+**Introduction to R and Statistical Testing – Entomology Laboratory, Functional Diversity and Ecosystem Services Research Group (DIVERFUN) – Natural History Museum – Universidad del Cauca, Popayán, Cauca, Colombia (2 hours)** \hfill [Mar 5, 2025]{.cvfloat}\
+This course covers preliminary criteria for understanding programming logic, followed by an in-depth exploration of core libraries and packages essential for biologists to conduct biological analyses and data visualizations.
+
+**Artificial Intelligence Tools for R Programming and Reproducible Science – Geology, Ecology, and Conservation Research Group – ASIO – Universidad del Cauca, Popayán, Cauca, Colombia (4 hours)** \hfill [May 16 – Jun 2, 2025]{.cvfloat}\
+This course introduces programming workflows in R, focusing on how to effectively troubleshoot complex programming issues when beginning to learn programming logic.
 
 ## Awards & Honors
 
-**Institutional Merit Recognition – Rectorate of the Universidad del Cauca** \hfill [Nov 22]{.cvfloat}\
+**Institutional Merit Recognition – Rectorate of the Universidad del Cauca** \hfill [Nov 2, 2025]{.cvfloat}\
 Awarded by the University Rector for outstanding academic and research contributions during the institution's 198th Anniversary. This represents the highest institutional honor for student excellence.
 
 **XIII Research Meeting in Biomedical Sciences, Morphological Skills, and Education – Universidad de Durango, Zacatecas Campus, Mexico** \hfill [Jun 2, 2025]{.cvfloat}\
@@ -70,16 +87,23 @@ Awarded by the University Rector for outstanding academic and research contribut
 
 ## Research Experience & Projects
 
-**Proposal for an Interurban Biological Corridor in the Tulcán Sector of the Municipality of Popayán: A Strategy for Biodiversity Conservation and Land Use Planning (ID: 6114) – Universidad del Cauca. Faculty of Education, Exact and Natural Sciences. Department of Biology. Non-Vascular Plant Taxonomy Area (Bryophytes)** \hfill [Jan 1 – Dec 30, 2024]{.cvfloat}\
-Quantified the number of families, genera, and species of bryophytes present in the Tulcán sector of the municipality of Popayán. Designed a management plan for the establishment of an interurban biological corridor in the Tulcán sector of the municipality of Popayán.
-
 **Evaluation of the Biological Functionality of Ethanolic and Aqueous Coca Leaf Extracts (ID: 6458) – Universidad del Cauca. Faculty of Education, Exact and Natural Sciences** \hfill[Aug 29, 2025 – Aug 28, 2026]{.cvfloat}\
 Determined the cytotoxicity & genotoxicity of aqueous and ethanolic extracts, simulated molecular interactions with pathological proteins, and modeled conformational changes through molecular dynamics for the discovery of novel biologically active compounds.
 
+**Proposal for an Interurban Biological Corridor in the Tulcán Sector of the Municipality of Popayán: A Strategy for Biodiversity Conservation and Land Use Planning (ID: 6114) – Universidad del Cauca. Faculty of Education, Exact and Natural Sciences. Department of Biology. Non-Vascular Plant Taxonomy Area (Bryophytes)** \hfill [Jan 1 – Dec 30, 2024]{.cvfloat}\
+Quantified the number of families, genera, and species of bryophytes present in the Tulcán sector of the municipality of Popayán. Designed a management plan for the establishment of an interurban biological corridor in the Tulcán sector of the municipality of Popayán.
+
 ## Work Experience
 
+**Developmental Biology and Neural Plasticity Research Group at Universidad del Cauca** \hfill [Sep 10, 2023 – Present]{.cvfloat}\
+**(Research Assistant / Coordinator)** Provided support, planning, and management for the organization of courses, workshops, and academic projects.
+
+**Administrative support for activities required by the Master's Program in Continental Hydrobiological Resources, within the framework of the Program Improvement Plan for the secnd academic term of 2026 (VADM. No. 4601)** \hfill [Oct 8 - Dec 8, 2026]{.cvfloat}\
+**Student assistant)**
+
+
 **Accreditation of Accreditable Undergraduate and Postgraduate Programs RG 2022-009 through the Center for Quality Management and Institutional Accreditation** \hfill [Apr 6 – Jul 6, 2026]{.cvfloat}\
-**(Student Assistant)** Assisted in data systematization, presentation design, and the high-quality accreditation process for the Biology undergraduate program.
+**(Student Assistant)** 
 
 **Private Biology and Chemistry Tutor at Pre-Universitario Smart – Popayán, Colombia** \hfill [Apr 1 – Jul 1, 2026]{.cvfloat}\
 
@@ -87,15 +111,34 @@ Determined the cytotoxicity & genotoxicity of aqueous and ethanolic extracts, si
 
 **Freelance English Language Instructor at Overcome The Barrier (OCTB)** \hfill [Nov 27, 2025 – Present]{.cvfloat}\
 
-**Herbarium Collection at the Natural History Museum, Universidad del Cauca** \hfill [Oct 2, 2024 – Jun 20, 2025]{.cvfloat}\
-**(Student Assistant)** Assisted in the management, preservation, and organization of botanical specimens deposited in the Herbarium of the Natural History Museum (MHN) at Universidad del Cauca.
+**Herbarium Collection at the Natural History Museum, Universidad del Cauca (VADM. No. 0835)** \hfill [Oct 2, 2024 – Jun 20, 2025]{.cvfloat}\
+**(Student Assistant)** 
 
-**Developmental Biology and Neural Plasticity Research Group at Universidad del Cauca** \hfill [Sep 10, 2023 – Present]{.cvfloat}\
-**(Research Assistant / Coordinator)** Provided support, planning, and management for the organization of courses, workshops, and academic projects.
+**Herbarium Collection at the Natural History Museum, Universidad del Cauca (VADM. No. 4890)** \hfill [Oct 2, 2024 – Jun 20, 2025]{.cvfloat}\
+**(Student Assistant)** 
 
 ## Conferences
 
 ### Presentation at scientific events (Speaker and Poster)
+
+**XIII Colombian Congress of Botany** \hfill [Oct 5-9, 2026]{.cvfloat}\
+
+- **(Poster)** Evaluation of viability and germination capacity in seeds of *Pterocaulon alopecuroides* (Lam.)
+DC.: a plant of medicinal importance
+
+- **(Poster)** Evaluation of the antifungal potential of *Piper eriopodon* (Miq.) C.D.C against lanosterol
+14-alpha-demethylase
+
+- **(Poster)** How do the physicochemical properties of secondary metabolites influence their medicinal
+potential?
+
+- **(Poster)** Preliminary phytochemical identification in hydroalcoholic extracts of leaves and bulbs of
+*Urceolina amazónica* (Linden ex Planch.) Christenh. & Byng
+
+
+- **(Poster)** Therapeutic potential of the metabolites present for the treatment of neurodegenerative
+diseases in *Urceolina amazonica* (Linden ex Planch.) Christenh. & Byng
+
 
 **III Colombian Congress of Developmental Biology**\hfill [Aug 1 – 14, 2026]{.cvfloat}\
 
@@ -161,23 +204,12 @@ Determined the cytotoxicity & genotoxicity of aqueous and ethanolic extracts, si
 
 **COVID-19: An Approach from Biology – Faculty of Education, Exact and Natural Sciences – Universidad del Cauca – Popayán, Cauca, Colombia** \hfill [Dec 4, 2020]{.cvfloat}\
 
-## Workshops Taught
-
-**Introduction to R and Statistical Testing – Entomology Laboratory, Functional Diversity and Ecosystem Services Research Group (DIVERFUN) – Natural History Museum – Universidad del Cauca, Popayán, Cauca, Colombia (2 hours)** \hfill [Mar 5, 2025]{.cvfloat}\
-This course covers preliminary criteria for understanding programming logic, followed by an in-depth exploration of core libraries and packages essential for biologists to conduct biological analyses and data visualizations.
-
-**Artificial Intelligence Tools for R Programming and Reproducible Science – Geology, Ecology, and Conservation Research Group – ASIO – Universidad del Cauca, Popayán, Cauca, Colombia (4 hours)** \hfill [May 16 – Jun 2, 2025]{.cvfloat}\
-This course introduces programming workflows in R, focusing on how to effectively troubleshoot complex programming issues when beginning to learn programming logic.
-
 ## Skills
 
 **Languages:** Spanish (Native), English (Professional Proficiency B2), Portuguese (Elementary Proficiency A1)
 
-**Bioinformatics** R, Python, Bash, Rust, C, AutoDock Vina, Boltz-1 & 2, AutoDock4, PyMol, AlphaFold, ADMET analysis, CB-Dock, IQ-Tree, DESeq2, Modeller, QSAR design
+**Bioinformatics** R, Python, Bash, AutoDock Vina, Boltz-1 & 2, AutoDock4, PyMol, AlphaFold, ADMET analysis, CB-Dock, IQ-Tree, DESeq2, Modeller, QSAR design
 
-**Educational Skills** Design and delivery of courses and workshops in biology, molecular biology, genetics, biochemistry, botany, chemistry, and scientific programming. Communication and dissemination of scientific content to academic and pre-university audiences.
-
-**Scientific Research** Design and execution of research projects, development of experimental and computational protocols, analysis and interpretation of results, scientific writing, and manuscript preparation.
 
 **Techniques** Metabolite extraction (Soxhlet and ultrasound), phytochemical screening, biological and taxonomic databases (Darwin Core, DwC).
 

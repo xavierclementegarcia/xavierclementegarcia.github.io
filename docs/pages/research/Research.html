@@ -2,21 +2,24 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="author" content="">
+<meta name="author" content="Xavier Clemente García Cevallos">
 
 <title>Ponencias – Xavier Clemente García Cevallos</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -38,18 +41,19 @@ ul.task-list li input[type="checkbox"] {
 <script src="../../site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="../../site_libs/quarto-html/popper.min.js"></script>
 <script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-98e621b51be31b2dbeca219b9718babb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../site_libs/bootstrap/bootstrap-dark-343182403a079ea3139ef084feb3c71c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../../site_libs/bootstrap/bootstrap-98e621b51be31b2dbeca219b9718babb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-2f14206061d944f871b82e249c6e6b3b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-dark-48adfb5b10c787c087d00ccf922b6eb9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../../site_libs/bootstrap/bootstrap-2f14206061d944f871b82e249c6e6b3b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -99,16 +103,10 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
   </script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
 
 <script type="text/javascript">
 const typesetMath = (el) => {
@@ -140,7 +138,7 @@ window.Quarto = {
 <link rel="stylesheet" href="../../styles.css">
 </head>
 
-<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Saltar al contenido principal</a><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -163,6 +161,7 @@ window.Quarto = {
       for (let i=0; i < toggles.length; i++) {
         const toggle = toggles[i];
         if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
           if (alternate) {
             toggle.classList.add("alternate");
           } else {
@@ -192,13 +191,19 @@ window.Quarto = {
       manageTransitions('#quarto-margin-sidebar .nav-link', true);
       // Switch the toggles
       setColorSchemeToggle(alternate)
-      // Hack to workaround the fact that safari doesn't
-      // properly recolor the scrollbar when toggling (#1455)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
       if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
         manageTransitions("body", false);
-        window.scrollTo(0, 1);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
         setTimeout(() => {
-          window.scrollTo(0, 0);
+          window.scrollTo(0, scrollY);
           manageTransitions("body", true);
         }, 40);
       }
@@ -292,6 +297,7 @@ window.Quarto = {
       // Read the current dark / light value
       let toAlternate = !hasAlternateSentinel();
       toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
       setStyleSentinel(toAlternate);
       toggleGiscusIfUsed(toAlternate, darkModeDefault);
       window.dispatchEvent(new Event('resize'));
@@ -306,15 +312,14 @@ window.Quarto = {
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Sitio web">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="../../index.html">
     <span class="navbar-title">Xavier Clemente García Cevallos</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Buscar"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Navegación de palanca" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Navegación de palanca" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -374,8 +379,9 @@ window.Quarto = {
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
-  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Alternar modo oscuro"><i class="bi"></i></a>
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Alternar modo oscuro" aria-label="Alternar modo oscuro"><i class="bi"></i></button>
 </div>
+            <div id="quarto-search" class="" title="Buscar"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -387,7 +393,7 @@ window.Quarto = {
         
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content" id="quarto-document-content" tabindex="-1">
 
 
 <header id="title-block-header" class="quarto-title-block default">
@@ -399,6 +405,12 @@ window.Quarto = {
 
 <div class="quarto-title-meta">
 
+    <div>
+    <div class="quarto-title-meta-heading">Autor/a</div>
+    <div class="quarto-title-meta-contents">
+             <p>Xavier Clemente García Cevallos </p>
+          </div>
+  </div>
     
   
     
@@ -412,8 +424,8 @@ window.Quarto = {
 <p>En este portafolio podrá consultar toda mi trayectoria científica.</p>
 <div id="listing-research" class="quarto-listing quarto-listing-container-grid">
 <div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-categories="MSUyQzMtJUNFJUIyLWdsdWNhbm8lMjBzaW50YXNhJTJDYWNvcGxhbWllbnRvJTIwbW9sZWN1bGFyJTJDZGl2ZXJnZW5jaWElMjBldm9sdXRpdmElMkNjb21wdWVzdG9zJTIwbmF0dXJhbGVzJTJDcmF0ZTRzaXRl" data-listing-date-sort="1786683600000" data-listing-file-modified-sort="1786756114091" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="315">
-<a href="../../pages/research/bio_desarrolllo/index.html" class="quarto-grid-link">
+<div class="g-col-1" data-index="0" data-categories="MSUyQzMtJUNFJUIyLWdsdWNhbm8lMjBzaW50YXNhJTJDYWNvcGxhbWllbnRvJTIwbW9sZWN1bGFyJTJDZGl2ZXJnZW5jaWElMjBldm9sdXRpdmElMkNjb21wdWVzdG9zJTIwbmF0dXJhbGVzJTJDcmF0ZTRzaXRl" data-listing-date-sort="1786683600000" data-listing-file-modified-sort="1786756114000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="315">
+<a href="../../pages/research/bio_desarrolllo/index.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
 <img loading="lazy" src="../../pages/research/bio_desarrolllo/image1.jpg" class="thumbnail-image card-img" style="height: 225px;">
@@ -443,8 +455,8 @@ Divergencia evolutiva de la 1,3 β glucano sintasa y su impacto en la afinidad s
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="1" data-categories="R2xpZm9jYWYlQzMlQTklMkNyZXByb2R1Y3Rpdm8lMkNUb3hpY2lkYWQlMkNkZXNvdmElMkNlY2xvc2klQzMlQjNuJTJDbG9jb21vY2klQzMlQjNu" data-listing-date-sort="1758949200000" data-listing-file-modified-sort="1783630029749" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="334">
-<a href="../../pages/research/drosophila_ciencia/index.html" class="quarto-grid-link">
+<div class="g-col-1" data-index="1" data-categories="R2xpZm9jYWYlQzMlQTklMkNyZXByb2R1Y3Rpdm8lMkNUb3hpY2lkYWQlMkNkZXNvdmElMkNlY2xvc2klQzMlQjNuJTJDbG9jb21vY2klQzMlQjNu" data-listing-date-sort="1758949200000" data-listing-file-modified-sort="1783630029000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="334">
+<a href="../../pages/research/drosophila_ciencia/index.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
 <img loading="lazy" src="../../pages/research/drosophila_ciencia/images.jpg" class="thumbnail-image card-img" style="height: 225px;">
@@ -476,8 +488,8 @@ Evaluación de efectos neuroreproductivos y morfológicos asociados a la exposic
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="2" data-categories="Z2VybWluYWNpJUMzJUIzbiUyQ3ZpYWJpbGlkYWQlMkNQdGVyb2NhdWxvbiUyQ2VzY2FyaWZpY2FjaSVDMyVCM24lMkN0ZW1wZXJhdHVyYSUyQ2luaGliaWNpJUMzJUIzbg==" data-listing-date-sort="1758862800000" data-listing-file-modified-sort="1783565281097" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="356">
-<a href="../../pages/research/viabilidad_ciencia/index.html" class="quarto-grid-link">
+<div class="g-col-1" data-index="2" data-categories="Z2VybWluYWNpJUMzJUIzbiUyQ3ZpYWJpbGlkYWQlMkNQdGVyb2NhdWxvbiUyQ2VzY2FyaWZpY2FjaSVDMyVCM24lMkN0ZW1wZXJhdHVyYSUyQ2luaGliaWNpJUMzJUIzbg==" data-listing-date-sort="1758862800000" data-listing-file-modified-sort="1783565281000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="356">
+<a href="../../pages/research/viabilidad_ciencia/index.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
 <img loading="lazy" src="../../pages/research/viabilidad_ciencia/images.jpg" class="thumbnail-image card-img" style="height: 225px;">
@@ -509,8 +521,8 @@ Germinación de semillas de <em>Pterocaulon alopecuroides</em> (Lam.) DC.: aport
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="3" data-categories="bWV0YWJvbGl0b3MlMkNwZXBlcm9taWElMkNBbHpoZWltZXIlMkNpbi1zaWxpY28lMkNQaW4x" data-listing-date-sort="1758258000000" data-listing-file-modified-sort="1783630910255" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="341">
-<a href="../../pages/research/pin1/index.html" class="quarto-grid-link">
+<div class="g-col-1" data-index="3" data-categories="bWV0YWJvbGl0b3MlMkNwZXBlcm9taWElMkNBbHpoZWltZXIlMkNpbi1zaWxpY28lMkNQaW4x" data-listing-date-sort="1758258000000" data-listing-file-modified-sort="1783630910000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="341">
+<a href="../../pages/research/pin1/index.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
 <img loading="lazy" src="../../pages/research/pin1/images.jpg" class="thumbnail-image card-img" style="height: 225px;">
@@ -540,8 +552,8 @@ Análisis in silico de metabolitos de <em>Peperomia</em> (Piperaceae) como poten
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="4" data-categories="ZWNsb3NpJUMzJUIzbiUyQ2Rlc2Fycm9sbG8lMkNnbGlmb2NhZiVDMyVBOSUyQ25ldXJvdG94aWNpZGFkJTJDcmVwcm9kdWN0aXZv" data-listing-date-sort="1757998800000" data-listing-file-modified-sort="1783568796317" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="310">
-<a href="../../pages/research/drosophila_simposio/index.html" class="quarto-grid-link">
+<div class="g-col-1" data-index="4" data-categories="ZWNsb3NpJUMzJUIzbiUyQ2Rlc2Fycm9sbG8lMkNnbGlmb2NhZiVDMyVBOSUyQ25ldXJvdG94aWNpZGFkJTJDcmVwcm9kdWN0aXZv" data-listing-date-sort="1757998800000" data-listing-file-modified-sort="1783568796000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="310">
+<a href="../../pages/research/drosophila_simposio/index.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
 <img loading="lazy" src="../../pages/research/drosophila_simposio/images.jpg" class="thumbnail-image card-img" style="height: 225px;">
@@ -571,8 +583,8 @@ Efectos reproductivos, neurotóxicos y morfológicos de la exposición al Glifoc
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="5" data-categories="UVNBUiUyQ3RveGljaWRhZCUyQ2luc2VjdG9zJTJDbW9kZWxvJTJDRHJvc29waGlsYSUyQ2luLXNpbGljbw==" data-listing-date-sort="1757998800000" data-listing-file-modified-sort="1783563815717" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="292">
-<a href="../../pages/research/qsar/index.html" class="quarto-grid-link">
+<div class="g-col-1" data-index="5" data-categories="UVNBUiUyQ3RveGljaWRhZCUyQ2luc2VjdG9zJTJDbW9kZWxvJTJDRHJvc29waGlsYSUyQ2luLXNpbGljbw==" data-listing-date-sort="1757998800000" data-listing-file-modified-sort="1783563815000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="292">
+<a href="../../pages/research/qsar/index.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
 <img loading="lazy" src="../../pages/research/qsar/images.jpg" class="thumbnail-image card-img" style="height: 225px;">
@@ -604,8 +616,8 @@ QSAR preliminar de toxicidad mediante un modelo de aprendizaje supervisado en <e
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="6" data-categories="SW4lMjB2aXZvJTJDTmV1cm90b3hpY2lkYWQlMkNSZXByb2R1Y2NpJUMzJUIzbiUyQ2V4dHJhY3RvJTJDVG94aWNpZGFkJTJDRHJvc29waGlsYQ==" data-listing-date-sort="1748235600000" data-listing-file-modified-sort="1783563602437" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="273">
-<a href="../../pages/research/brasil/index.html" class="quarto-grid-link">
+<div class="g-col-1" data-index="6" data-categories="SW4lMjB2aXZvJTJDTmV1cm90b3hpY2lkYWQlMkNSZXByb2R1Y2NpJUMzJUIzbiUyQ2V4dHJhY3RvJTJDVG94aWNpZGFkJTJDRHJvc29waGlsYQ==" data-listing-date-sort="1748235600000" data-listing-file-modified-sort="1783563602000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="273">
+<a href="../../pages/research/brasil/index.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
 <img loading="lazy" src="../../pages/research/brasil/images.png" class="thumbnail-image card-img" style="height: 225px;">
@@ -637,8 +649,8 @@ QSAR preliminar de toxicidad mediante un modelo de aprendizaje supervisado en <e
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="7" data-categories="Q2FzdGFzJTJDZXhvY2l0b3NpcyUyQ3NpbiVDMyVBMXB0aWNhJTJDTmV1cm90b3hpY2lkYWQlMkNNQVBLJTJDcmVwcm9kdWNjaSVDMyVCM24=" data-listing-date-sort="1748235600000" data-listing-file-modified-sort="1783568900515" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="311">
-<a href="../../pages/research/socolen/index.html" class="quarto-grid-link">
+<div class="g-col-1" data-index="7" data-categories="Q2FzdGFzJTJDZXhvY2l0b3NpcyUyQ3NpbiVDMyVBMXB0aWNhJTJDTmV1cm90b3hpY2lkYWQlMkNNQVBLJTJDcmVwcm9kdWNjaSVDMyVCM24=" data-listing-date-sort="1748235600000" data-listing-file-modified-sort="1783568900000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="311">
+<a href="../../pages/research/socolen/index.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
 <img loading="lazy" src="../../pages/research/socolen/image.png" class="thumbnail-image card-img" style="height: 225px;">
@@ -670,8 +682,8 @@ Evaluación <em>in silico</em> de la expresión diferencial de vías conductuale
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="8" data-categories="R2xpZm9jYWYlQzMlQTklMkNOZXVyb3RveGljaWRhZCUyQ1JlcHJvZHVjY2klQzMlQjNuJTJDc3VibGV0YWwlMkNUb3hpY2lkYWQlMkNHbGlmb3NhdG8lMkNEcm9zb3BoaWxh" data-listing-date-sort="1748235600000" data-listing-file-modified-sort="1783568945515" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="288">
-<a href="../../pages/research/mexico/index.html" class="quarto-grid-link">
+<div class="g-col-1" data-index="8" data-categories="R2xpZm9jYWYlQzMlQTklMkNOZXVyb3RveGljaWRhZCUyQ1JlcHJvZHVjY2klQzMlQjNuJTJDc3VibGV0YWwlMkNUb3hpY2lkYWQlMkNHbGlmb3NhdG8lMkNEcm9zb3BoaWxh" data-listing-date-sort="1748235600000" data-listing-file-modified-sort="1783568945000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="288">
+<a href="../../pages/research/mexico/index.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
 <img loading="lazy" src="../../pages/research/mexico/Picture1.png" class="thumbnail-image card-img" style="height: 225px;">
@@ -705,8 +717,8 @@ Evaluación de los efectos neurotóxicos, reproductivos y morfológicos por expo
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="9" data-categories="QWx6aGVpbWVyJTJDaGVtYXRvZW5jZWYlQzMlQTFsaWNhJTJDZmxhdm9ub2lkZXMlMkNjdW1hcmluYXMlMkNwdGVyb2NhdWxvbiUyMGFsb3BlY3Vyb2lkZXMlMkNyZWNlcHRvciUyQ2FjZXRpbGNvbGluZXN0ZXJhc2E=" data-listing-date-sort="1745557200000" data-listing-file-modified-sort="1783563235647" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="319">
-<a href="../../pages/research/pterocaulon_2/index.html" class="quarto-grid-link">
+<div class="g-col-1" data-index="9" data-categories="QWx6aGVpbWVyJTJDaGVtYXRvZW5jZWYlQzMlQTFsaWNhJTJDZmxhdm9ub2lkZXMlMkNjdW1hcmluYXMlMkNwdGVyb2NhdWxvbiUyMGFsb3BlY3Vyb2lkZXMlMkNyZWNlcHRvciUyQ2FjZXRpbGNvbGluZXN0ZXJhc2E=" data-listing-date-sort="1745557200000" data-listing-file-modified-sort="1783563235000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="319">
+<a href="../../pages/research/pterocaulon_2/index.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
 <img loading="lazy" src="../../pages/research/pterocaulon_2/colne.png" class="thumbnail-image card-img" style="height: 225px;">
@@ -740,8 +752,8 @@ Evaluación in silico del potencial terapeútico de <em>Pterocaulon alopecuroide
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="10" data-categories="RWZlY3RvJTIwdGVtcGVyYXR1cmElMjBBJTIwKEVUJTJDJTIwQSklMkNQdGVyb2NhdWxvbiUyMGFsb3BlY3Vyb2lkZXMlMkNnZXJtaW5hY2klQzMlQjNu" data-listing-date-sort="1730869200000" data-listing-file-modified-sort="1786754752092" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="372">
-<a href="../../pages/research/viabilidad_semillas/index.html" class="quarto-grid-link">
+<div class="g-col-1" data-index="10" data-categories="RWZlY3RvJTIwdGVtcGVyYXR1cmElMjBBJTIwKEVUJTJDJTIwQSklMkNQdGVyb2NhdWxvbiUyMGFsb3BlY3Vyb2lkZXMlMkNnZXJtaW5hY2klQzMlQjNu" data-listing-date-sort="1730869200000" data-listing-file-modified-sort="1786754752000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="372">
+<a href="../../pages/research/viabilidad_semillas/index.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
 <img loading="lazy" src="../../pages/research/viabilidad_semillas/image1.jpg" class="thumbnail-image card-img" style="height: 225px;">
@@ -767,8 +779,8 @@ Viabilidad y capacidad germinativa en semillas de <em>Pterocaulon alopecuroides<
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="11" data-categories="QnJpb2xvZyVDMyVBRGElMkNYSUlDQ0IlMkNDaGFybGE=" data-listing-date-sort="1730782800000" data-listing-file-modified-sort="1783563390934" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="191">
-<a href="../../pages/research/biodiversidad_briofitas_popayan/index.html" class="quarto-grid-link">
+<div class="g-col-1" data-index="11" data-categories="QnJpb2xvZyVDMyVBRGElMkNYSUlDQ0IlMkNDaGFybGE=" data-listing-date-sort="1730782800000" data-listing-file-modified-sort="1783563390000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="191">
+<a href="../../pages/research/biodiversidad_briofitas_popayan/index.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
 <img loading="lazy" src="../../pages/research/biodiversidad_briofitas_popayan/image1.jpg" class="thumbnail-image card-img" style="height: 225px;">
@@ -806,15 +818,50 @@ Biodiversidad de Briofitas en la Universidad del Cauca, Popayán
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
     if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
-      const a = window.document.createElement('a');
-      a.classList.add('top-right');
-      a.classList.add('quarto-color-scheme-toggle');
-      a.href = "";
-      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Alternar modo oscuro");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
       const i = window.document.createElement("i");
       i.classList.add('bi');
-      a.appendChild(i);
-      window.document.body.appendChild(a);
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Alternar modo oscuro");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
     }
     setColorSchemeToggle(hasAlternateSentinel())
     const icon = "";
@@ -893,7 +940,8 @@ Biodiversidad de Briofitas en la Universidad del Cauca, Popayán
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -902,8 +950,69 @@ Biodiversidad de Briofitas en la Universidad del Cauca, Popayán
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -917,6 +1026,7 @@ Biodiversidad de Briofitas en la Universidad del Cauca, Popayán
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -1079,44 +1189,54 @@ Biodiversidad de Briofitas en la Universidad del Cauca, Popayán
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -1214,6 +1334,9 @@ Biodiversidad de Briofitas en la Universidad del Cauca, Popayán
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Código desplazable","output":"Salida desplazable"};
   </script>
 </div> <!-- /content -->
 <footer class="footer">
